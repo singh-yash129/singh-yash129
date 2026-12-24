@@ -157,17 +157,7 @@ I'm always looking for the next interesting full stack, database, or AI systems 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&width=100%" width="100%"/>
 </div>
 
-## 📊 GitHub Stats
 
-<div align="center">
-
-![GitHub Stats Card](https://ghstats.dev/api/card?username=singh-yash129&theme=light)
-
-![Top Languages](https://ghstats.dev/api/langs?username=singh-yash129&theme=light&max_langs=12)
-
-![Contribution Sparkline](https://ghstats.dev/api/sparkline?username=singh-yash129&theme=light&days=90&width=500&height=120)
-
-</div>
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&width=100%" width="100%"/>
